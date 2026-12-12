@@ -1,43 +1,74 @@
 {
-  "_nota": "Registro de regalos de @hower.prospecta para ManyChat. Una entrada por palabra clave. tipo: imagen (ToFu) o enlace (MoFu/BoFu). Lo actualiza el paso de publicacion de cada semana.",
-  "regalos": [
-    {
-      "palabra": "CHECKLIST",
-      "variantes": ["CHECKLIST", "Checklist", "checklist", "check list"],
-      "tipo": "imagen",
-      "imagen_url": "https://raw.githubusercontent.com/AndresQuiVal/hower-ig-media/master/regalos/checklist.png",
-      "enlace": null,
-      "dm_apertura": "¡Hola! 👋 Aquí tienes el checklist para saber a quién escribir primero. Toca el botón y te lo envío.",
-      "boton": "Quiero el checklist",
-      "dm_regalo": "Aquí lo tienes 👇 Úsalo antes de cada sesión de prospección: treinta segundos por perfil.",
-      "publicacion": "Carrusel vie 11-dic-2026 «Antes de prospectar a alguien para tu MLM, revisa esto»"
-    },
-    {
-      "palabra": "RUTINA",
-      "variantes": ["RUTINA", "Rutina", "rutina"],
-      "tipo": "imagen",
-      "imagen_url": "https://raw.githubusercontent.com/AndresQuiVal/hower-ig-media/master/regalos/rutina.png",
-      "enlace": null,
-      "dm_apertura": "¡Hola! 👋 Aquí tienes la plantilla de la tarea roca y la revisión semanal para ti y tu equipo. Toca el botón y te la envío.",
-      "boton": "Quiero la plantilla",
-      "dm_regalo": "Aquí la tienes 👇 Compártela con tu equipo y revisen juntos los números cada semana.",
-      "publicacion": "Reel sáb 12-dic-2026 «3 motivos por los que tú y tu equipo siguen estancados»"
-    },
-    {
-      "palabra": "GUÍA",
-      "variantes": ["GUÍA", "GUIA", "Guía", "Guia", "guía", "guia"],
-      "tipo": "imagen",
-      "imagen_url": "https://raw.githubusercontent.com/AndresQuiVal/hower-ig-media/master/regalos/guia.png",
-      "enlace": null,
-      "dm_apertura": "¡Hola! 👋 Aquí tienes la guía de primeros mensajes. Toca el botón y te la envío.",
-      "boton": "Quiero la guía",
-      "dm_regalo": "Aquí la tienes 👇 Elige el mensaje según la situación y adáptalo siempre a cada persona.",
-      "publicacion": "Pieza lun 14-dic-2026"
-    }
-  ],
-  "respuestas_publicas": [
-    "¡Te lo envié por mensaje! 📩",
-    "Listo, revisa tus mensajes 📩",
-    "¡Enviado! Míralo en tus mensajes 🙌"
-  ]
+ "_nota": "Registro de regalos de @hower.prospecta para ManyChat. Una entrada por palabra clave. tipo: imagen (ToFu) o enlace (MoFu/BoFu). Lo actualiza el paso de publicacion de cada semana.",
+ "regalos": [
+  {
+   "palabra": "CHECKLIST",
+   "variantes": [
+    "CHECKLIST",
+    "Checklist",
+    "checklist",
+    "check list"
+   ],
+   "tipo": "imagen",
+   "imagen_url": "https://raw.githubusercontent.com/AndresQuiVal/hower-ig-media/master/regalos/checklist.png",
+   "enlace": null,
+   "dm_apertura": "¡Hola! 👋 Aquí tienes el checklist para saber a quién escribir primero. Toca el botón y te lo envío.",
+   "boton": "Quiero el checklist",
+   "dm_regalo": "Aquí lo tienes 👇 Úsalo antes de cada sesión de prospección: treinta segundos por perfil.",
+   "publicacion": "Carrusel vie 11-dic-2026 «Antes de prospectar a alguien para tu MLM, revisa esto»"
+  },
+  {
+   "palabra": "RUTINA",
+   "variantes": [
+    "RUTINA",
+    "Rutina",
+    "rutina"
+   ],
+   "tipo": "imagen",
+   "imagen_url": "https://raw.githubusercontent.com/AndresQuiVal/hower-ig-media/master/regalos/rutina.png",
+   "enlace": null,
+   "dm_apertura": "¡Hola! 👋 Aquí tienes la plantilla de la tarea roca y la revisión semanal para ti y tu equipo. Toca el botón y te la envío.",
+   "boton": "Quiero la plantilla",
+   "dm_regalo": "Aquí la tienes 👇 Compártela con tu equipo y revisen juntos los números cada semana.",
+   "publicacion": "Reel sáb 12-dic-2026 «3 motivos por los que tú y tu equipo siguen estancados»"
+  },
+  {
+   "palabra": "GUÍA",
+   "variantes": [
+    "GUÍA",
+    "GUIA",
+    "Guía",
+    "Guia",
+    "guía",
+    "guia"
+   ],
+   "tipo": "imagen",
+   "imagen_url": "https://raw.githubusercontent.com/AndresQuiVal/hower-ig-media/master/regalos/guia.png",
+   "enlace": null,
+   "dm_apertura": "¡Hola! 👋 Aquí tienes la guía de primeros mensajes. Toca el botón y te la envío.",
+   "boton": "Quiero la guía",
+   "dm_regalo": "Aquí la tienes 👇 Elige el mensaje según la situación y adáptalo siempre a cada persona.",
+   "publicacion": "Pieza lun 14-dic-2026"
+  },
+  {
+   "palabra": "VISTO",
+   "variantes": [
+    "VISTO",
+    "Visto",
+    "visto"
+   ],
+   "tipo": "imagen",
+   "imagen_url": "https://raw.githubusercontent.com/AndresQuiVal/hower-ig-media/master/regalos/visto.png",
+   "enlace": null,
+   "dm_apertura": "¡Hola! 👋 Aquí tienes la guía para retomar una conversación que se quedó en visto. Toca el botón y te la envío.",
+   "boton": "Quiero la guía",
+   "dm_regalo": "Aquí la tienes 👇 Úsala con esas conversaciones que se quedaron a medias.",
+   "publicacion": "Carrusel mar 15-dic-2026 «¿Te responden y después desaparecen?»"
+  }
+ ],
+ "respuestas_publicas": [
+  "¡Te lo envié por mensaje! 📩",
+  "Listo, revisa tus mensajes 📩",
+  "¡Enviado! Míralo en tus mensajes 🙌"
+ ]
 }
