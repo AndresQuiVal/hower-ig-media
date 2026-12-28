@@ -1,0 +1,16 @@
+@font-face{font-family:P;font-weight:500;src:url(node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2)}
+@font-face{font-family:P;font-weight:600;src:url(node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+@font-face{font-family:P;font-weight:700;src:url(node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2)}
+@font-face{font-family:P;font-weight:800;src:url(node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--v:#6B4EFF;--n:#141128;--t:#1E1A3A;--vp:#4B33C9;--l:#A17EFF;--lav:#FBFAFF;--b:#E7E3F2;--s:#F3F0FF;--t2:#6E6790}
+body{width:1080px;height:1920px;overflow:hidden;font-family:P;color:var(--t);position:relative;background:linear-gradient(165deg,#8A6CFF,#4B33C9)}
+.abs{position:absolute}
+.circ{position:absolute;border-radius:50%;background:#fff}
+.card{background:#fff;border-radius:36px;box-shadow:0 24px 60px rgba(20,17,40,.30)}
+.pill{display:inline-flex;align-items:center;gap:16px;border-radius:99px;padding:12px 32px;font-weight:700;white-space:nowrap}
+.av{position:relative;border-radius:50%;flex:none}
+.av .ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 40deg,#6B4EFF,#A17EFF,#6B4EFF,#4B33C9,#6B4EFF)}
+.av .ring.off{background:#D9D4EA}
+.av img{position:absolute;inset:8%;width:84%;height:84%;border-radius:50%;object-fit:cover;border:6px solid #fff}
+.ic{width:1em;height:1em;display:inline-block;background:currentColor;flex:none}
