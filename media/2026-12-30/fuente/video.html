@@ -100,8 +100,8 @@ const popin=(el,t,o={})=>{T.from(el,{scale:.4,opacity:0,duration:.42,ease:pop,..
 const cut=(a,b,t,s='whoosh_s')=>{const x=t-.18; show(b,x); T.fromTo(a,{x:0},{x:-1140,duration:.4,ease:'power3.in',immediateRender:false},x-.12); hide(a,x+.3); T.fromTo(b,{x:1140},{x:0,duration:.46,ease:'power3.out',immediateRender:false},x+.06); sfx(s,x-.05,.8)};
 T.to('#c1',{x:-90,y:70,duration:END,ease:'none'},0).to('#c2',{x:80,y:-60,duration:END,ease:'none'},0);
 // 1 hook
-show('#s1',0); sfx('whoosh',0,.7);
-T.from('#t1',{y:-60,opacity:0,duration:.35,ease:'power3.out'},.02);
+$('#s1').style.visibility='visible'; sfx('whoosh',0,.7); // visible desde el fotograma 0
+T.from('#t1',{y:-40,duration:.35,ease:'power3.out'},.02);
 [w(0,3),w(0,4),w(0,5)].forEach((t,i)=>{popin($$('.mini')[i],t-.06,{rotation:-10+10*i}); sfx('pop',t-.04);});
 $$('.mini').forEach((e,i)=>{T.to(e,{y:-16,duration:.32,yoyo:true,repeat:1,ease:'sine.inOut'},w(0,7)+i*.28)});
 // 2 perfil bonito
