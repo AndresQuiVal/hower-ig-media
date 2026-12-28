@@ -59,8 +59,8 @@ mus=dec('musica.mp3');mus=np.tile(mus,int(np.ceil(N/len(mus))))[:N]
 mus*=.10/ .16*rms(voz)*.9/ (np.sqrt((mus**2).mean())+1e-9)*1.0
 w=int(.25*SR);e=np.convolve(np.abs(voz),np.ones(w)/w,'same');du=1-.35*np.clip(e/(e.max()*.35),0,1)
 fo=np.ones(N);k=int(1.2*SR);fo[-k:]=np.linspace(1,0,k)**1.5;fi=np.minimum(1,np.arange(N)/(.3*SR))
-mus*=(du*1.6)*fo*fi*.55
+mus*=(du*1.6)*fo*fi*.21
 out=voz+mus+fx*.9*fo
 print('voz rms',rms(voz),'mus rms',np.sqrt((mus**2).mean()),'dB rel',20*np.log10(np.sqrt((mus**2).mean())/rms(voz)))
 out.astype(np.float32).tofile('mix.f32')
-subprocess.run(f'ffmpeg -v error -y -f f32le -ar {SR} -ac 1 -i mix.f32 -af loudnorm=I=-13.5:TP=-1.2:LRA=9 -ar {SR} -ac 2 mix.wav',shell=True,check=True)
+subprocess.run(f'ffmpeg -v error -y -f f32le -ar {SR} -ac 1 -i mix.f32 -af loudnorm=I=-13.5:TP=-1.2:LRA=9,volume=0.8dB -ar {SR} -ac 2 mix.wav',shell=True,check=True)
